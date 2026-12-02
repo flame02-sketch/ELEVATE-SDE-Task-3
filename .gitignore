@@ -1,0 +1,4 @@
+﻿node_modules/
+.env
+credvault.db
+credvault.db-journal
